@@ -27,10 +27,10 @@ nav ul{
 nav a{
     text-decoration: none;
     color:var(--dark-color);
-    background-color: aliceblue;
+    background-color: red;
     width: 20px;
     font-weight: bold;
-    transition: 1.5s;
+    transition: 0.75s;
 }
 nav a:hover{
     color: var(--primary-color);
@@ -53,14 +53,14 @@ p{
     color: white;
     border-radius: 10px;
     border: none;
-    transition: 2s;
+    transition: 0.75s;
     padding: 15px 25px;
     font-size: 15px;
     cursor: pointer;
-    background-color: darkkhaki;
+    background-color: --secondary-color;
 }
 .join:hover{
-    background-color: palevioletred;
+    background-color: rgb(63, 1, 1);
     color: var(--dark-color);
     transform: scale(1.05);
 }
@@ -73,12 +73,13 @@ p{
     padding: 15px 25px;
     font-size: 15px;
     cursor: pointer;
-    background-color: darkkhaki;
+    background-color: --secondary-color;
 }
 .learn:hover{
-    background-color: palevioletred;
+    background-color: rgb(63, 1, 1);
     color: var(--dark-color);
     transform: scale(1.05);
+    text-decoration-color: #ffffff;
 }
 .about h2{
     text-align: center;
